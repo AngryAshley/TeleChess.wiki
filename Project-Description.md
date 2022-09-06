@@ -5,14 +5,14 @@
 ## Why this Idea
 For people who like to play chess but have no friends nearby but still want to play with physical pieces
 
+[
 ## Problems we need to solve
 * How do we move a chess piece without touching it?
 * What size does the chess board need to be?
 * 
 
-
 ## How does it Work
-Making a remote chess board comes with it's fair share of problems you need to solve.
+Making a remote chess board comes with it's fair share of problems you need to solve. See header [Problems we need to solve](## Problems we need to solve) 
 
 
 ## Alternatives
