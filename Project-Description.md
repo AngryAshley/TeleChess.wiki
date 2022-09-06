@@ -7,7 +7,7 @@ For people who like to play chess but have no friends nearby but still want to p
 
 ## How does it Work
 Making a remote chess board comes with it's fair share of problems you need to solve. See header [Problems we need to solve](#Problems-we-need-to-solve). If we solve these problems we can create a successful project. 
-The plan is to move the chess pieces using a CoreXY system and an electromagnet attached to it. The Chess pieces will have a neodymium magnet attached in them. By turning the electromagnet you can "grab" one of the pieces and move it by using the CoreXY system. The movement detection will be done by HALL Effect Sensors.
+The plan is to move the chess pieces using a CoreXY system to move an electromagnet underneath the board. The Chess pieces will have a neodymium magnet attached in them for the electromagnet to grab on to. By turning on the electromagnet you can "grab" one of the pieces and move it by using the CoreXY system. The movement will be detected using HALL Effect Sensors under each of the chess board fields.
 
 ## Alternatives
 
