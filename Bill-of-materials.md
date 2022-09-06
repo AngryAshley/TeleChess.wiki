@@ -3,7 +3,7 @@ BOM lists items required per board
 * 2x Servo
 * 32x Neodymium magnets
 * 1x electromagnet
-* 1x microcontroller
+* 1x esp32
 * 1x display
 * 1x rotary encoder (reset / menu nav)
 * 1x buzzer
