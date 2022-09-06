@@ -10,7 +10,8 @@ Making a remote chess board comes with it's fair share of problems you need to s
 The plan is to move the chess pieces using a CoreXY system and an electromagnet attached to it. The Chess pieces will have a neodymium magnet attached in them. By turning the electromagnet you can "grab" one of the pieces and move it by using the CoreXY system. The movement detection will be done by HALL Effect Sensors.
 
 ## Alternatives
-Using LCD touch screens
+
+Using LCD 
 
 
 ## Problems we need to solve
