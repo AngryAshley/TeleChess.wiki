@@ -19,4 +19,3 @@ Using LCD
 * What size does the chess board need to be?
 * What microcontroller are we going to use?
 * What chess engine are we using for singleplayer
-[#1](../issues/1)
