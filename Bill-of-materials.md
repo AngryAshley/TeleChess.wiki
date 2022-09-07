@@ -11,5 +11,6 @@ BOM lists items required per board
 * 1x assembly plate (MDF)
 * 2x servo arm (custom design/print)
 
+(test)[https://github.com/AngryAshley/TeleChess/issues/4]
 
 
