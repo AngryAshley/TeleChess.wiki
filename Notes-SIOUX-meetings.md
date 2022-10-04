@@ -26,7 +26,7 @@ Answer: Okay
 Feedback: Okay  
 
 
-### 4-10-22 - Whiteboard sessions
+# 4-10-22 - Whiteboard sessions
 Hoeft niet alle bad weather dingen af te hangen. zeg eerlijk dat je het niet hebt en dat het buiten scope valt.
 vraag voor extra tijd als het nodig is.
 code reviews zijn grotendeels suggesties, tenzij expliciet vermeld dat het kritiek is.
