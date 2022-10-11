@@ -4,12 +4,13 @@
 
 ## Participants and Interested Parties
 ### Participants
-* Ashley
-* Thijs
-* Jim
-* Mike
+* Ashley Verburg
+* Thijs Berings
 * Mees van Leusden
+* Jim Wanten
 * Sten Teeuwen
+* Mike van Herwijnen
+
 
 ### Project owners:
 * Freddy Hurkmans
@@ -33,12 +34,16 @@ And the Server team, made up of Jim, Mike and Sten.
 Although the team is split up in 2 teams, the members can be given other tasks which would make them working on something other then their general team.
 
 ## Group Appointments
-
-
+The roles in the team are divided as follows:
+* Ashley Verburg - Developer, Git maestro, Scrum master
+* Thijs Berings - Developer
+* Mees Van Leusden - Developer, notulist
+* Jim Wanten - Developer, mascot
+* Sten Teeuwen - "Senior" programmer
+* Mike van Herwijnen - Developer, Project owner
 
 ## Communication Plan
-
-
+Our primary communication method is through our team discord, which is divided in the general chat, for general communication, and the smoesjes channel for informing people about the reason for being absent.
 
 ## Risks and Dependencies
 
