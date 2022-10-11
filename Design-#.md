@@ -1,18 +1,18 @@
-## System
+# System
 
-### Subsystems
+## Subsystems
 
-### Hardware
+## Hardware
 
-### Interrelationships
+## Interrelationships
 
-## Class Diagram
-
-
-## Modules and Interrelationships
+# Class Diagram
 
 
-## Communication Protocols
+# Modules and Interrelationships
+
+
+# Communication Protocols
 Because the main objective of the network is to communicate chess moves, this should be its priority. Beyond this, the network must also be able to convey administrative messages, like starting a new game, commuicationg board setup and establishing the rules.
 
 To ensure compatibility with chess engines and to make the messages as short as possible, we choose to use a prefix for commands, namely '.', a character that does not appear in the PGN standard.
