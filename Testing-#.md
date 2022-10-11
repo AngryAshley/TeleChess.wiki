@@ -1,5 +1,5 @@
-## Test (testname)
+# Test (testname)
 
-### (testname) Test Plan
+## (testname) Test Plan
 
-### (testname) Test Report
+## (testname) Test Report
