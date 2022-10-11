@@ -13,3 +13,8 @@
 
 
 ## Communication Protocols
+Because the main objective of the network is to communicate chess moves, this should be its priority. Beyond this, the network must also be able to convey administrative messages, like starting a new game, commuicationg board setup and establishing the rules.
+
+To ensure compatibility with chess engines and to make the messages as short as possible, we choose to use a prefix for commands, namely '.', a character that does not appear in the PGN standard.
+
+Game moves (For example, QxB3) will be sent over the network as-is, since they will be the most common message. Commands will be sent over the network prefixed with a '.', for example: ".new 127.0.0.1 classic 240 white" Arguments will be space-separated, unless otherwise noted.
