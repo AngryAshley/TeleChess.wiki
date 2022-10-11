@@ -7,7 +7,8 @@
 ## Interrelationships
 
 # Class Diagram
-
+## Server Class Diagram Version 1
+![image](https://user-images.githubusercontent.com/60743089/193829592-c48aef4a-9794-4dc6-9769-e9f6f40db027.png)
 
 # Modules and Interrelationships
 
