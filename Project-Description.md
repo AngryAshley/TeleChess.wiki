@@ -4,19 +4,19 @@
 
 ## Participants and Interested Parties
 ### Participants
-Ashley
-Thijs
-Jim
-Mike
-Mees van Leusden
-Sten Teeuwen
+* Ashley
+* Thijs
+* Jim
+* Mike
+* Mees van Leusden
+* Sten Teeuwen
 
 ### Project owners:
-Freddy Hurkmans
-Sioux
+* Freddy Hurkmans
+* Sioux
 
 ### Interested Parties
-Fontys
+* Fontys
 
 
 ## Approach and Working Method
