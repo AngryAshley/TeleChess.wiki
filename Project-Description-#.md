@@ -1,5 +1,6 @@
 # Objective
-
+In this project we will build a prototype of a long distance chessboard, with which a person can play against opponents around the world with real chess pieces. We will realize this project spread out over 18 weeks, divided up into 6 sprints of 3 weeks each.
+For us to consider this project done, we must be able to communicate from the board to the server, and receive moves from the server, another indicator is when our chessboard can move chess pieces by itself without human interference.
 
 
 # Participants and Interested Parties
