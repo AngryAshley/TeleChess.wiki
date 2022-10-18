@@ -1,3 +1,20 @@
+# User Experience
+
+## Singleplayer Mode
+The board will allow for singleplayer games to be played as well, if no friends or family are available for a game.
+The Singleplayer mode will have two distinct modes: Online and Offline.
+
+### Online mode
+
+Online singleplayer will be relatively simple to implement. The server will offer clients which are connected to a chess engine. This could be any CLI engine, but we prefer Stockfish. We could have the server offer multiple kinds of engines at once. Some may prefer Stockfish while others may want to play against Hiarcs or Rybka.
+The player can choose which engine they want to be matched with and at which ELO they want the engine to run. The server then sets up an engine client and connects it to the same game as the player who requested it. 
+
+### Offline mode
+
+In some situations, one might not have internet but would still like to play a game of chess against a virtual opponent. We want to implement an offline chess engine by writing one directly inside the code of the microprocessor. We will be using MicroMax 4.8 for this, a well known microcontroller-oriented engine with an estimated ELO of 2400. This is the only ELO level the engine can run at, thus setting the strength will not be possible in offline mode.
+The board should check its connection to both the internet and the TeleChess server on startup. If either of the connections is broken, the board will display a message about this and ask the user if they want to start a game in offline mode. If the user acknowledges, a game will start against MicroMax.
+
+
 # System
 
 ## Subsystems
@@ -5,7 +22,6 @@
 ### Server
 
 ### TeleChess board
-
 
 ## Hardware
 
