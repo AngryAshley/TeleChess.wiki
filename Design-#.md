@@ -2,9 +2,31 @@
 
 ## Subsystems
 
+### Server
+
+### Client
+
+
 ## Hardware
 
 ## Interrelationships
+
+# Program Flow
+
+## Events
+
+### Server
+
+### Client
+1. 
+
+## State Diagrams
+
+### Server
+
+### Client
+
+
 
 # Class Diagram
 ## Server Class Diagram Version 1
@@ -14,7 +36,7 @@
 
 
 # Communication Protocols
-Because the main objective of the network is to communicate chess moves, this should be its priority. Beyond this, the network must also be able to convey administrative messages, like starting a new game, commuicationg board setup and establishing the rules.
+Because the main objective of the network is to communicate chess moves, this should be its priority. Beyond this, the network must also be able to convey administrative messages, like starting a new game, communication board setup and establishing the rules.
 
 To ensure compatibility with chess engines and to make the messages as short as possible, we choose to use a prefix for commands, namely '.', a character that does not appear in the PGN standard.
 
