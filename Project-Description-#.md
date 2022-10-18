@@ -5,12 +5,12 @@ For us to consider this project done, we must be able to communicate from the bo
 
 # Participants and Interested Parties
 ## Participants
-* Ashley Verburg
-* Thijs Berings
+* Ashley Katherine Merel Verburg
+* Thijs Willem Berings
 * Mees van Leusden
-* Jim Wanten
+* Jim Wilhelmus Franciscus Wanten
 * Sten Teeuwen
-* Mike van Herwijnen
+* Mike Martinus Gerardus van Herwijnen
 
 
 ## Project owners:
