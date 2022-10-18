@@ -22,7 +22,7 @@ Today we held our pitch to introduce our idea to Sioux, following our presentati
 4. Is there also a server involved in this?
 > Answer: To make this expandable, the server will track the chess game to have multiple games at the same time.
 5. What happens when 2 pieces are lifted at the same time?
-> Answer:
+> Answer: the board spontaneously combusts
 
 ### Sioux Whiteboard Session
 During our whiteboard session with Sioux we got some valuable feedback:
