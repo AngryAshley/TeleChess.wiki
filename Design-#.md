@@ -4,7 +4,7 @@
 
 ### Server
 
-### Client
+### TeleChess board
 
 
 ## Hardware
@@ -17,14 +17,14 @@
 
 ### Server
 
-### Client
+### TeleChess board
 1. 
 
 ## State Diagrams
 
 ### Server
 
-### Client
+### TeleChess board
 
 
 
