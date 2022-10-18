@@ -7,7 +7,7 @@ For us to consider this project done, we must be able to communicate from the bo
 ## Participants
 * Ashley Katherine Merel Verburg
 * Thijs Willem Berings
-* Mees van Leusden
+* Mees niks noppes van Leusden
 * Jim Wilhelmus Franciscus Wanten
 * Sten Teeuwen
 * Mike Martinus Gerardus van Herwijnen
