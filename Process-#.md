@@ -15,7 +15,7 @@
 Today we held our pitch to introduce our idea to Sioux, following our presentation they had multiple questions for us:
 1. Do you intent to imitate the coreXY?
 > Answer: Buying is really expensive.
-2. Ho do you detect the moves of the other person?
+2. How do you detect the moves of the other person?
 > Answer: The Hall-effect sensors will detect the moves.
 3. Are you going to check on illegal moves?
 > Answer: Yes we do want to check legal moves.
@@ -23,6 +23,8 @@ Today we held our pitch to introduce our idea to Sioux, following our presentati
 > Answer: To make this expandable, the server will track the chess game to have multiple games at the same time.
 5. What happens when 2 pieces are lifted at the same time?
 > Answer: the board spontaneously combusts
+6. No nevermind, it's stupid.
+> Answer: ok
 
 ### Sioux Whiteboard Session
 During our whiteboard session with Sioux we got some valuable feedback:
