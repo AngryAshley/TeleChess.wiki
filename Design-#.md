@@ -60,7 +60,8 @@ Game moves (For example, QxB3) will be sent over the network as-is, since they w
 
 
 After a meeting we came up with all the possible commands with its parameters:
- --> To server
+
+ --> To server,
  <-- From server
 * --> Logon {UserID}
 * --> Logoff 
