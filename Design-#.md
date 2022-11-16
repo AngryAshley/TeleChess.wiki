@@ -70,6 +70,9 @@ After a meeting we came up with all the possible commands with its parameters:
 * <-- GameEnd {Reason**} 
 * <-- Response {Code***} [Msg]
 * <-> Fen {FenString}
+
 \* Resign, Drawoffer, DrawDecline, Pause, Resume
+
 \** Draw, Resign {color}, Mate {color}, ResignTime {color}, 50MoveRule {color}, RepetitionRule {color}, Disconnect {color}
+
 \*** Generic ACK, Generic NAK, Generic Error, Illegal Move, No game Found, Opponent disconnected, Player Joined
