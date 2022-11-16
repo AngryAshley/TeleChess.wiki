@@ -58,7 +58,10 @@ To ensure compatibility with chess engines and to make the messages as short as 
 
 Game moves (For example, QxB3) will be sent over the network as-is, since they will be the most common message. Commands will be sent over the network prefixed with a '$', for example: "$Make White classic [240] " Arguments will be space-separated, unless otherwise noted.
 
+
 After a meeting we came up with all the possible commands with its parameters:
+ --> To server
+ <-- From server
 * --> Logon {UserID}
 * --> Logoff 
 * <-> Keepalive
