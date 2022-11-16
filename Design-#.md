@@ -76,3 +76,5 @@ After a meeting we came up with all the possible commands with its parameters:
 \** Draw, Resign {color}, Mate {color}, ResignTime {color}, 50MoveRule {color}, RepetitionRule {color}, Disconnect {color}
 
 \*** Generic ACK, Generic NAK, Generic Error, Illegal Move, No game Found, Opponent disconnected, Player Joined
+
+To reduce traffic, we intend to combine all possible combinations of Game end reasons and Colors into a single message byte. The same will be done for response messages
